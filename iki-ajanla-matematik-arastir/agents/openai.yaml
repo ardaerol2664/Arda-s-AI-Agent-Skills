@@ -1,4 +1,14 @@
 interface:
-  display_name: "İki Ajanla Matematik Araştırması"
-  short_description: "İki ajanla matematiksel iddiayı araştır ve denetle"
-  default_prompt: "$iki-ajanla-matematik-arastir ile bu matematiksel iddiayı araştır ve ispatı veya karşı örneği denetle."
+  display_name: İki Ajanla Matematik Araştırması
+  short_description: İki ajanla matematiksel iddiayı araştır ve denetle
+  default_prompt: $iki-ajanla-matematik-arastir ile bu matematiksel iddiayı araştır
+    ve ispatı veya karşı örneği denetle.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
