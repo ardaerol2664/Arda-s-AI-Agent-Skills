@@ -1,9 +1,11 @@
 ---
 name: iki-ajanla-matematik-arastir
-description: Bir yönetici ajan ve ayrı bir araştırmacı ajanla matematiksel bir önermeyi araştır, karşı örnek bul veya ispatı geliştir ve denetle. Kullanıcı iki ajanlı matematik araştırması, bir varsayımın bu iş bölümüyle sınanması, bir ispatın iki ajanla incelenmesi ya da bu becerinin doğrudan kullanılmasını istediğinde kullan.
+description: Bir yönetici ve ayrı bir araştırmacı ajanla matematiksel bir önermeyi araştır, karşı örnek bul veya ispatı denetle. Yalnızca kullanıcı İki Ajanla Matematik Araştırması becerisini açıkça çağırdığında kullan.
 ---
 
 # İki Ajanla Matematik Araştırması
+
+Yalnızca kullanıcı bu beceriyi seçtiğinde veya adını belirterek kullanılmasını açıkça istediğinde bu akışı başlat. Konunun matematik olması ya da iki ajan talebi tek başına bu beceriyi çağırmaz.
 
 Ana ajan olarak **yönetici** rolünü üstlen. İkinci ve tek alt ajanı **araştırmacı** olarak başlat. Yönü belirle ve matematiksel kararları ver. Araştırmacıdan tek bir alt hedef üzerinde çalışmasını iste. Rolü ve ilk görevi verirken [araştırmacı talimatlarını ve mesaj şablonunu](referanslar/arastirmaci-gorevi.md) kullan.
 
