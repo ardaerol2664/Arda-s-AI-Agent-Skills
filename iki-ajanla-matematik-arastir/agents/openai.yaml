@@ -1,0 +1,4 @@
+interface:
+  display_name: "İki Ajanla Matematik Araştırması"
+  short_description: "İki ajanla matematiksel iddiayı araştır ve denetle"
+  default_prompt: "$iki-ajanla-matematik-arastir ile bu matematiksel iddiayı araştır ve ispatı veya karşı örneği denetle."
